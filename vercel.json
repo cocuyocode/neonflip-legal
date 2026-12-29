@@ -3,6 +3,10 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/tester", "destination": "https://docs.google.com/forms/d/e/1FAIpQLSddc9Fi4wYaDDD5X3QbS8htONyT7UH2wzyTDG5mK5P2NH1ObA/viewform", "permanent": false },
+    { "source": "/tester/", "destination": "https://docs.google.com/forms/d/e/1FAIpQLSddc9Fi4wYaDDD5X3QbS8htONyT7UH2wzyTDG5mK5P2NH1ObA/viewform", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",
